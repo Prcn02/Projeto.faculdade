@@ -1,0 +1,141 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: darkred;
+    margin: 0;
+    height: 100vh; 
+    display: flex;
+    flex-direction: column; 
+}
+
+.navbar-custom {
+    background-color: white;
+    color: black;
+    padding: 1rem;
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: bold;
+    color: black;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.navbar-custom .navbar-brand:hover {
+    color: red;
+}
+
+.navbar-custom .nav-link {
+    color: black;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #00c853;
+}
+
+.container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    height: 100vh; 
+    margin-top: 70px; 
+    padding: 0 15px; 
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+h2 {
+    color: black;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+input.form-control {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 12px;
+    border-radius: 5px;
+    width: 48%;
+    margin-top: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+button.btn-primary {
+    background-color: black;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+button.btn-primary:hover {
+    background-color: #333;
+}
+
+button.btn-secondary {
+    background-color: #f44336;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+button.btn-secondary:hover {
+    background-color: #e53935;
+}
+
+.d-flex.justify-content-between {
+    display: flex;
+    justify-content: space-between;
+}
+
+p.text-center {
+    margin-top: 15px;
+    text-align: center;
+}
+
+p.text-center a {
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+p.text-center a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+    .card {
+        padding: 20px;
+        width: 100%;
+    }
+    .navbar-custom {
+        padding: 15px;
+    }
+
+    .d-flex.justify-content-between {
+        flex-direction: column;
+        gap: 10px;
+    }
+    button {
+        width: 100%;
+    }
+}
